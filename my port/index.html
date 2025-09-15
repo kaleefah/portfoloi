@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ɱυʂƚαϝα— Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <h1 class="header__logo">ɱυʂƚαϝα</h1>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__container">
+        <h2 class="hero__title">Crafting <span class="hero__highlight">Timeless</span> Digital Experiences</h2>
+        <p class="hero__subtitle">Web Development | UI/UX | Creative Solutions</p>
+        <a href="#projects" class="btn btn--primary">Explore Work</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h3 class="section__title">About Me</h3>
+        <p class="section__text">I’m a passionate developer who combines clean code with sophisticated design to deliver seamless and elegant web solutions. With expertise in HTML, CSS, PHP, and a refined eye for aesthetics, I bring your vision to life.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h3 class="section__title">Selected Projects</h3>
+        <div class="projects__grid">
+          <article class="project-card">
+            <img src="assets/images/project1.webp" alt="Project 1 screenshot" class="project-card__image" />
+            <div class="project-card__overlay">
+              <h4 class="project-card__title">Project One</h4>
+              <p class="project-card__description">An elegant e-commerce platform built with PHP and custom CMS.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/images/project2.webp" alt="Project 2 screenshot" class="project-card__image" />
+            <div class="project-card__overlay">
+              <h4 class="project-card__title">Project Two</h4>
+              <p class="project-card__description">Responsive portfolio site with sleek animations and modern UI.</p>
+            </div>
+          </article>
+
+          <!-- Add more projects as needed -->
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h3 class="section__title">Get In Touch</h3>
+        <form action="contact.php" method="POST" class="contact__form" novalidate>
+          <input type="text" name="name" placeholder="Full Name" class="input" required />
+          <input type="email" name="email" placeholder="Email Address" class="input" required />
+          <textarea name="message" rows="5" placeholder="Your Message" class="input" required></textarea>
+          <button type="submit" class="btn btn--secondary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <p>© 2025 ɱυʂƚαϝα. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
